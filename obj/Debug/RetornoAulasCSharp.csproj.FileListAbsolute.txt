@@ -1,0 +1,10 @@
+C:\Users\gustavo.noliveira11\source\repos\RetornoAulasCSharp\RetornoAulasCSharp\bin\Debug\RetornoAulasCSharp.exe.config
+C:\Users\gustavo.noliveira11\source\repos\RetornoAulasCSharp\RetornoAulasCSharp\bin\Debug\RetornoAulasCSharp.exe
+C:\Users\gustavo.noliveira11\source\repos\RetornoAulasCSharp\RetornoAulasCSharp\bin\Debug\RetornoAulasCSharp.pdb
+C:\Users\gustavo.noliveira11\source\repos\RetornoAulasCSharp\RetornoAulasCSharp\obj\Debug\RetornoAulasCSharp.csproj.AssemblyReference.cache
+C:\Users\gustavo.noliveira11\source\repos\RetornoAulasCSharp\RetornoAulasCSharp\obj\Debug\RetornoAulasCSharp.Properties.Resources.resources
+C:\Users\gustavo.noliveira11\source\repos\RetornoAulasCSharp\RetornoAulasCSharp\obj\Debug\RetornoAulasCSharp.csproj.GenerateResource.cache
+C:\Users\gustavo.noliveira11\source\repos\RetornoAulasCSharp\RetornoAulasCSharp\obj\Debug\RetornoAulasCSharp.csproj.CoreCompileInputs.cache
+C:\Users\gustavo.noliveira11\source\repos\RetornoAulasCSharp\RetornoAulasCSharp\obj\Debug\RetornoAulasCSharp.exe
+C:\Users\gustavo.noliveira11\source\repos\RetornoAulasCSharp\RetornoAulasCSharp\obj\Debug\RetornoAulasCSharp.pdb
+C:\Users\gustavo.noliveira11\source\repos\RetornoAulasCSharp\RetornoAulasCSharp\obj\Debug\RetornoAulasCSharp.Form1.resources
