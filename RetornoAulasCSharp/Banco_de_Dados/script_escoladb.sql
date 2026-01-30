@@ -1,0 +1,12 @@
+CREATE DATABASE EscolaDB;
+
+USE EscolaDB;
+GO
+
+CREATE TABLE Alunos (
+ Id INT IDENTITY(1,1) PRIMARY KEY,
+ Nome VARCHAR(100) NOT NULL,
+ Email VARCHAR(100),
+ Telefone Varchar(20)
+ );
+ 
